@@ -2,7 +2,6 @@ La validation d’une commande se passe lorsqu’un client aura validé sa comma
 
 Pour que le Store Manager puisse valider une commande il doit:
 - Aller en haut à gauche de la page sur le 'W'.
-
 ![](https://i.imgur.com/G6lTrXl.png)
 
 - Sur l'onglet WooCommerce, et ensuite sur commandes.
