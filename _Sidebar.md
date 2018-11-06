@@ -7,9 +7,9 @@
   * [Catalogue](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Catalogue)
     * [Gérer catalogue](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/G%C3%A9rer-catalogue)
   * [Achats/Commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Achats)
-    * [Validation](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Validations-des-commandes)
-    * [Historique](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Historique-des-commandes)
     * [PayPal](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/PayPal)
+    * [Validation des commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Validations-des-commandes)
+    * [Historique des commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Historique-des-commandes)
   * [Login](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Login)
     * [Identification SMS](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Identification-SMS)
   
