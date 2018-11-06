@@ -1,6 +1,7 @@
 [Home](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki)
 * [Mise en place de WordPress](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Mise-en-place-de-WordPress)  
 * [Mise en place du versionning](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Mise-en-place-du-versionning)
+* [Extensions WordPress](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Extensions-WordPress)
 * [WooCommerce](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/WooCommerce)
   * [Profils/Utillisateurs](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Configuration-des-profils)
   * [Catalogue](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Catalogue)
