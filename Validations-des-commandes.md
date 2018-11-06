@@ -15,8 +15,8 @@ Pour que le Store Manager puisse valider une commande il doit:
  
 - Pour pouvoir modifier la transaction de 'en attente' à 'terminé', il suffit juste de cliquer sur le petit oeil et ensuite sur le bouton modifier
 
-![](https://i.imgur.com/1IiqaWC.png)
-![](https://i.imgur.com/a2Ol4vo.png)
+![](https://i.imgur.com/VnQzYjc.png)
+![](https://i.imgur.com/7Sp6XUG.png)
 
 - Vous avez maintenant accès à tout les détails et vous pouvez modifier l'état de la commande.
 
