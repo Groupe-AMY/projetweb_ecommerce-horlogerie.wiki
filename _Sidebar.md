@@ -11,4 +11,5 @@
     * [Historique des commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Historique-des-commandes)
     * [PayPal](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/PayPal)
   * [Login](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Login)
+    * [Identification SMS](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Identification-SMS)
   
