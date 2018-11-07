@@ -1,4 +1,4 @@
-    Menu
+# Menu
 
 [Home](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki)
 * Mise en place de WordPress
