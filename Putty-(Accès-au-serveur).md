@@ -1,7 +1,7 @@
 # Configurer Putty
-_La machine virtuelle est sous environnement linux, veuillez suivre ce lien pour la liste des commandes de base : https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base_
+_La machine virtuelle est sous environnement linux, veuillez suivre ce lien pour la liste des commandes de base :  https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base_
 
-Récupérer  l’installer  pour  putty  et  l’exécuter  sur  votre  environnement  local : https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html.
+Récupérez  l’installer  pour  putty  et  l’exécuter  sur  votre  environnement  local. (https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 Définir l'ip cible
 
