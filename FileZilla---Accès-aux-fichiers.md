@@ -1,0 +1,1 @@
+_Cette partie n'a pas été nécessaire à la configuration du site mais permet de pouvoir gérer les fichiers du site à distance_
