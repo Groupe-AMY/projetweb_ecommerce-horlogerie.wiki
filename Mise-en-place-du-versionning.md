@@ -2,7 +2,7 @@ Créez un projet sur GitHub
 
 ![](https://i.imgur.com/oqCs4aY.png)
 
-Ouvrez git et faites un "git clone (lien du projet projet)"
+Ouvrez git et faites un "git clone (lien du projet)"
 
 ![](https://i.imgur.com/FrUaxDI.png)
 
