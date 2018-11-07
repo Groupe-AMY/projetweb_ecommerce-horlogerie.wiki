@@ -16,4 +16,5 @@
     * [Historique des commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Historique-des-commandes)
   * [Login](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Login)
     * [Identification SMS](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Identification-SMS)
+* [Problèmes rencontrés](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Probl%C3%A8mes-rencontr%C3%A9s)
   
