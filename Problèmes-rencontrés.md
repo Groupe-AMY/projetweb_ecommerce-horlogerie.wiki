@@ -5,4 +5,4 @@ Néanmoins les partie la plus délicates ont été
 * La méthode de paiement par PayPal
 * Identification par sms
 
-Pour plus d'informations, se référer aux onglets correspondants
+Pour plus d'informations, se référer aux onglets correspondants.
