@@ -10,7 +10,7 @@ Une fois que vous voulez enregistrer ce que vous faites vous devez faire un "git
 
 ![](https://i.imgur.com/fQ6AiB8.png)
 
-cliquez sur insert pour donner un nom a votre commit et faites eschape ":wq"
+cliquez sur insert pour donner un nom a votre commit et faites Esc -> ":wq"
 
 ![](https://i.imgur.com/b5rV3iC.png)
 
