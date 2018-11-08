@@ -22,6 +22,6 @@ Choisissez le fichier csv et n'oublier pas de préciser que le séparateur CSV e
 
 ![](https://i.imgur.com/rqZkXzp.png)
 
-Ne rien toucher à la partie "Mapper les champs CSV aux produits"
+Ne rien toucher à la partie **Mapper les champs CSV aux produits**
 
 Exécutez l'import
