@@ -1,4 +1,4 @@
-Bienvenue au wiki du projet.
+Bienvenue sur le wiki du projet.
 
 Le menu à droite vous permettra de naviguer dans les pages du wiki.
 
