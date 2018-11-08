@@ -1,3 +1,5 @@
+_La difficulté rencontrée ici a été la compléxité de l'extension qui fut difficile à mettre en place_
+
 ## Configuration
 
 Créez un comptre à cette adresse : https://signup.duo.com/
