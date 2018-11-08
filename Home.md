@@ -8,7 +8,7 @@ La marche à suivre suivante nous semble la plus adéquate pour permettre à l'a
    1. Putty / Accès au serveur
    1. FileZilla / Accès aux fichiers
 1. WooCommerce
-   1. Catalogue
-      1. Base de données
+   1. Base de données
+      1. Catalogue
 
 Le reste peut être fait dans n'importe quel ordre, tout en respectant la hiérarchie des sections (celle du menu).
