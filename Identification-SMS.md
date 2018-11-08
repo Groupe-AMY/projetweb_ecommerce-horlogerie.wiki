@@ -1,8 +1,8 @@
-_La difficulté rencontrée ici a été la compléxité de l'extension qui fut difficile à mettre en place_
+_La difficulté rencontrée ici a été la compléxité de l'extension qui fut difficile à mettre en place. la documentation de l'extension fut d'un grand aide **https://duo.com/docs/wordpress**__
 
 ## Configuration
 
-Créez un comptre à cette adresse : https://signup.duo.com/
+Créez un comptre à cette adresse : _https://signup.duo.com/_
 
 Connectez-vous et allez à **Applications**
 
