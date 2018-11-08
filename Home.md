@@ -11,4 +11,4 @@ La marche à suivre suivante nous semble la plus adéquate pour permettre à l'a
    1. Base de données
       1. Catalogue
 
-Le reste peut être fait dans n'importe quel ordre, tout en respectant la hiérarchie des sections (celle du menu).
+Le reste peut être fait dans n'importe quel ordre, tout en respectant la hiérarchie des sections (celles du menu affiché à droite).
