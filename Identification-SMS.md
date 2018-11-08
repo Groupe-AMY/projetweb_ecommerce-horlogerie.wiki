@@ -10,7 +10,7 @@ Cliquez sur **Protect an Application** et prennez **WordPress** dans la liste d'
 
 ![](https://i.imgur.com/kbU6l4u.png)
 
-Connectez-vous à votre tableau de bord WordPress comme administrateur (compte "user").
+Connectez-vous à votre tableau de bord WordPress comme administrateur (compte **user**).
 
 Aller à **Extensions** -> **Ajoutez** dans la barre de navigation de gauche. Recherchez "Duo Two-Factor Authentication". Installez et activez le.
 
