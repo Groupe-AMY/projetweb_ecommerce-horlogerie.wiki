@@ -2,7 +2,7 @@ Voici un schéma montrant les différents profils de l'application. L'administra
 
 ![](https://i.imgur.com/4lD3YBT.png)
 
-Pour creer ces profils on doit aller sur "ajouter un utilisateur" dans un compte admin.
+Pour creer ces profils on doit aller sur **ajouter un utilisateur** dans un compte admin.
 
 ![](https://i.imgur.com/YWEypEz.png)
 
@@ -22,7 +22,7 @@ Tous les autres rôles sont des rôles wordpress qui pourait devenir utiles dans
 
 ![](https://i.imgur.com/LqusW0O.png)
 
-Pour finir cliquez sur "ajouter un utilisateur" pour l’insérer dans la base de données
+Pour finir cliquez sur **ajouter un utilisateur** pour l’insérer dans la base de données
 ![](https://i.imgur.com/iI9ejF7.png)
 
 
