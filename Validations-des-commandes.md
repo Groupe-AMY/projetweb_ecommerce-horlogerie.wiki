@@ -5,7 +5,7 @@ Pour que le Store Manager puisse valider une commande il doit:
 
 ![](https://i.imgur.com/G6lTrXl.png)
 
-- Sur l'onglet WooCommerce, et ensuite sur commandes.
+- Allez sur l'onglet 'WooCommerce' et ensuite sur 'commandes'.
 
 ![](https://i.imgur.com/WyEENDt.png)
 
@@ -13,10 +13,9 @@ Pour que le Store Manager puisse valider une commande il doit:
 
 ![](https://i.imgur.com/3NLJuco.png)
  
-- Pour pouvoir modifier la transaction de 'en attente' à 'terminé', il suffit juste de cliquer sur le petit oeil et ensuite sur le bouton modifier
+- Pour pouvoir modifier la transaction de 'en attente' à 'terminé', il suffit juste de cliquer sur le petit oeil et ensuite sur le bouton modifier.
 
 ![](https://i.imgur.com/VnQzYjc.png)
-
 
 - Vous avez maintenant accès à tout les détails et vous pouvez modifier l'état de la commande.
 
