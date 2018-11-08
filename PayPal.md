@@ -14,4 +14,4 @@ Changez l'**Email PayPal**, l'**E-mail du destinataire** et l'**Action de paieme
 
 ![](https://i.imgur.com/PhkhHou.png)
 
-_En phase de développement il y a l'option **PayPal sandbox** que vous pouvez cocher. Plus d'infos se trouvent sur ce lien : https://developer.paypal.com/_
+_En phase de développement il y a l'option **PayPal sandbox** que vous pouvez cocher. Plus d'infos se trouvent sur ce lien : https://developer.paypal.com/. Néanmoins, vous serez obligé d'utiliser de vrais compte paypal pour tester le cycle de vie d'une transaction, étant donné qu'avec la sandbox les commandes se mettent de toute façon en attente, peut importe les options choisies._
