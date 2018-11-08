@@ -19,4 +19,4 @@ Pour que le Store Manager puisse valider une commande il doit:
 
 - Vous avez maintenant accès à tout les détails et vous pouvez modifier l'état de la commande.
 
-![](https://i.imgur.com/7Sp6XUG.png)
+![](https://i.imgur.com/paFyLfF.png)
