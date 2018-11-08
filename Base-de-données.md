@@ -10,11 +10,11 @@ _Pour connaître cette syntaxe j'ai crée un article moi-même depuis le back-of
 _Tout ceci a donné le fichier : projetweb_ecommerce-horlogerie/Dev/BaseDeDonnees/BD Horlogerie_import-wp.csv_
 
 # Importation de la base
-Allez dans la partie Produits du back-office
+Allez dans la partie **Produits** du back-office
 
 ![](https://i.imgur.com/9jk6Tpm.png)
 
-Cliquez sur Importer
+Cliquez sur **Importer**
 
 ![](https://i.imgur.com/NCKkKF1.png?1)
 
