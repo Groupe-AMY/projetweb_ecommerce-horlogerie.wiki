@@ -2,11 +2,11 @@ Pour visualiser votre historique de commandes en tant que client, il vous suffit
 
 ![](https://i.imgur.com/RR3rAQV.png)
 
-- Une fois arriver sur 'Mon compte', cliquez sur 'Commandes'.
+- Une fois arrivé sur 'Mon compte', cliquez sur 'Commandes'.
 
 ![](https://i.imgur.com/LMq9uOQ.png)
 
-- Vous voyez maintenant tout les achats que vous avez passé sur le site internet.
+- Vous voyez maintenant tous les achats que vous avez passé sur le site internet.
 
 ![](https://i.imgur.com/3k9iIUp.png)
 
