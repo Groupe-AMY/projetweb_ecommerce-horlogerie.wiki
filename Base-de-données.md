@@ -1,4 +1,4 @@
-## Problèmes rencontrés
+### Problèmes rencontrés
 _Cette partie fut une des compliquées, dû au fait qu'un fichier Google Docs nous a été fourni et qu'on ne peut pas directement l'importer sur WordPress._
 
 _Il a donc fallu passer par l'extension "Import" de WooCommerce et exporter le Google Docs en fichier csv._
@@ -9,7 +9,7 @@ _Pour connaître cette syntaxe j'ai crée un article moi-même depuis le back-of
 
 _Tout ceci a donné le fichier : projetweb_ecommerce-horlogerie/Dev/BaseDeDonnees/BD Horlogerie_import-wp.csv_
 
-## Importation de la base
+# Importation de la base
 Allez dans la partie Produits du back-office
 
 ![](https://i.imgur.com/9jk6Tpm.png)
