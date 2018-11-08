@@ -1,4 +1,3 @@
-# Configurer Putty
 _La machine virtuelle est sous environnement linux, veuillez suivre ce lien pour la liste des commandes de base :  https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base_
 
 Récupérez  l’installer  pour  putty  et  l’exécuter  sur  votre  environnement  local. _https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html_
