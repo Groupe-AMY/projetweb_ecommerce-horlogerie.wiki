@@ -25,9 +25,3 @@ Choisissez le fichier csv et n'oublier pas de préciser que le séparateur CSV e
 Ne rien toucher à la partie "Mapper les champs CSV aux produits"
 
 Exécutez l'import
-
-Ne pas oublier d'ajouter la catégorie "En stock" aux produits pour qu'ils apparaissent dans cette catégorie
-
-![](https://i.imgur.com/g0wFXqs.png)
-
-![](https://i.imgur.com/T0u5wFw.png)
