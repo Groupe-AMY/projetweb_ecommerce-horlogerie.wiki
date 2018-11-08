@@ -40,7 +40,7 @@ Vous devriez avoir cela comme résultat
 ![](https://i.imgur.com/IeRn6OE.png)
 
 Enregistrer
-# Redirection de la page d'accueil
+## Redirection de la page d'accueil
 
 Installez et activez l'extension **Redirection**
 
@@ -55,3 +55,20 @@ Cliquez sur **Ajouter une nouvelle**
 Dans l'URL cible mettez l'adresse de votre page d'accueil et dans l'URL cible mettez l'adresse de la catégorie **En stock**
 
 ![](https://i.imgur.com/fECaWz7.png)
+## Filtres
+
+Installez et ajoutez l'extension **Premmerce WooCommerce Product Filter**
+
+![](https://i.imgur.com/cm2Gg7B.png)
+
+Configurez les filtres par attribut comme suit
+
+![](https://i.imgur.com/JSs2HSx.png)
+
+Pour finir aller dans l'onglet **Widget**
+
+![](https://i.imgur.com/2bmcqd5.png)
+
+Et ajoutez les deux widgets suivants à la partie **Colonne latérale**
+
+![](https://i.imgur.com/2dq6yAn.png)
