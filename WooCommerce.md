@@ -1,4 +1,4 @@
-Connectez-vous à votre tableau de bord WordPress comme administrateur (compte "user").
+Connectez-vous à votre tableau de bord WordPress comme administrateur (compte **user**).
 
 Aller à Extensions -> Ajoutez dans la barre de navigation de gauche. Recherchez "WooCommerce". Installez et activez le.
 
