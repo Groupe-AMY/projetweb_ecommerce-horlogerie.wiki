@@ -2,7 +2,7 @@
 
 Connectez-vous sur le site et allez sur la page **En stock**.
 
-![](https://i.imgur.com/CSsEGyG.png)
+![](https://i.imgur.com/CSsEGyG.png) 
 
 Cliquez sur l'article souhaité.
 
