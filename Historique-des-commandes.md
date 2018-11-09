@@ -1,6 +1,6 @@
 Pour visualiser votre historique de commandes en tant que client, il vous suffit tout simplement de cliquer sur **Mon compte**.
 
-![](https://i.imgur.com/RR3rAQV.png)
+![](https://i.imgur.com/RR3rAQV.png) 
 
 Une fois arrivé sur **Mon compte**, cliquez sur **Commandes**.
 
