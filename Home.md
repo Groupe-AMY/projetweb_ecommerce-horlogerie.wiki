@@ -6,7 +6,6 @@ La marche à suivre suivante nous semble la plus adéquate pour permettre à l'a
 1. Mise en place de WordPress
    1. WordPress / Bitnami
    1. Putty / Accès au serveur
-   1. FileZilla / Accès aux fichiers
 1. WooCommerce
    1. Base de données
       1. Catalogue
