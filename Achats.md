@@ -1,24 +1,31 @@
-# Comment acheter un produit
+# Cycle de vie d'un achat
+Voici un schéma montrant le cycle de vie d'un achat de la part d'un client
 
-Connectez-vous sur le site et allez sur la page **En stock**.
+![](https://i.imgur.com/W45yZPh.png)
 
-![](https://i.imgur.com/CSsEGyG.png) 
+Pour l'expliquer brièvement : 
 
-Cliquez sur l'article souhaité.
+Lorsque l'utilisateur arrive sur le site, il va tomber sur la page de connexion s'il n'est pas connecté, ou sur la page d'accueil (En stock) s'il était déjà connecté.
+
+Ensuite, il va rechercher l'article qu'il veut
+
+![](https://i.imgur.com/Y5uHIOe.png)
+
+Choisir l'article souhaité.
 
 ![](https://i.imgur.com/DLhKBV6.png)
 
-Choisissez la quantité et ajoutez au panier
+Choisir la quantité et l'ajoutez au panier
 
 ![](https://i.imgur.com/B0jOXxV.png)
 
-Répétez ces 3 dernières étapes pour tous les autres produits.
+Répéter ces 3 dernières étapes pour tous les autres produits.
 
-Une fois que vous avez tous vos articles dans le panier et cliquez sur **Valider la commande**
+Une fois qu'il aura tout les articles qu'il veut dans son panier et il va cliquer sur **Valider la commande**
 
 ![](https://i.imgur.com/8SLSBV1.png)
 
-Insérez les champs avec vos données, cochez la case et cliquez ensuite sur **Payer avec PayPal**
+Insérer ses données personnelles champs avec vos données, cochez la case et cliquez ensuite sur **Payer avec PayPal**
 
 ![](https://i.imgur.com/ifPDZr8.png)
 
