@@ -2,7 +2,7 @@
 
 Vous devez vous connecter avec un compte store manager et allez sur le **tableau de bord**
 
-![](https://i.imgur.com/XNC4c8P.png)
+![](https://i.imgur.com/XNC4c8P.png) 
 
 Allez sur **Produits** et cliquez sur **Ajouter produit**
 
