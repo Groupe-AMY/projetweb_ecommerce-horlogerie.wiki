@@ -6,7 +6,6 @@
   * [Putty / Accès au serveur](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Putty-(Acc%C3%A8s-au-serveur))
   * [FileZilla / Accès aux fichiers](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/FileZilla-(Acc%C3%A8s-aux-fichiers))
 * [Mise en place du versionning](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Mise-en-place-du-versionning)
-* [Extensions WordPress](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Extensions-WordPress)
 * [WooCommerce](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/WooCommerce)
   * [Profils / Utillisateurs](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Configuration-des-profils)
   * [Base de données](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Base-de-donn%C3%A9es)
@@ -18,5 +17,6 @@
       * [Historique des commandes](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Historique-des-commandes)
   * [Login](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Login)
     * [Identification SMS](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Identification-SMS)
+* [Extensions WordPress](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Extensions-WordPress)
 * [Problèmes rencontrés](https://github.com/Groupe-AMY/projetweb_ecommerce-horlogerie/wiki/Probl%C3%A8mes-rencontr%C3%A9s)
   
