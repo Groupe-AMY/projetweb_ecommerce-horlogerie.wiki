@@ -25,14 +25,16 @@ Une fois qu'il aura tout les articles qu'il veut dans son panier et il va clique
 
 ![](https://i.imgur.com/8SLSBV1.png)
 
-Insérer ses données personnelles champs avec vos données, cochez la case et cliquez ensuite sur **Payer avec PayPal**
+Insérer ses données personnelles champs avec vos données, accepter les conditions d'utilisation et cliquer sur **Payer avec PayPal**
 
 ![](https://i.imgur.com/ifPDZr8.png)
 
-Connectez-vous et cliquez sur les boutons bleus.
+Se connecter à PayPal et cliquer sur les boutons bleus.
 
 ![](https://i.imgur.com/h9PDsAY.png)
 
-Une fois que le paiement est terminé, cliquez sur "Return to Merchant"
+Une fois que le paiement est terminé, cliquer sur "Return to Merchant"
 
 ![](https://i.imgur.com/zWxbQ2q.png)
+
+Une fois cela fait, il verra les informations de sa commande.
