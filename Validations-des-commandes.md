@@ -4,7 +4,7 @@ Pour que le Store Manager puisse valider une commande il doit :
 
 Aller en haut à gauche de la page sur le "W" de WordPress.
 
-![](https://i.imgur.com/G6lTrXl.png)
+![](https://i.imgur.com/G6lTrXl.png) 
 
 Aller sur l'onglet **WooCommerce** et ensuite sur **Commandes**.
 
